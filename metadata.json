@@ -1,0 +1,6 @@
+{
+  "name": "72 Giờ Chốt Thương Vụ",
+  "description": "Game tình huống tương tác thực tế về đội ngũ kinh doanh giải pháp doanh nghiệp của Viettel dưới sức ép 72 giờ chốt thương vụ.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
